@@ -1,0 +1,206 @@
+{
+  "primary_mcqs": [
+    {
+      "question": "What is the minimum education requirement found as a primary match for AI/ML engineering?",
+      "options": {
+        "a": "Bachelor\u2019s degree in Computer Science (B.Tech)",
+        "b": "Master\u2019s degree in Physics",
+        "c": "High school diploma",
+        "d": "Associate degree in Information Technology"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which programming language is emphasized as a primary skill for building AI/ML models?",
+      "options": {
+        "a": "JavaScript",
+        "b": "C++",
+        "c": "Python",
+        "d": "Ruby"
+      },
+      "correct_answer": "c"
+    },
+    {
+      "question": "What minimum professional experience in AI/ML engineering is considered a primary match?",
+      "options": {
+        "a": "1 year",
+        "b": "2+ years",
+        "c": "5+ years",
+        "d": "No experience required"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which cloud platforms are mentioned as part of the primary match for deployment experience?",
+      "options": {
+        "a": "Google Cloud Platform and IBM Cloud",
+        "b": "Azure and AWS",
+        "c": "DigitalOcean and Linode",
+        "d": "Heroku and Firebase"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which of the following is a must-have knowledge area found in the primary match for NLP?",
+      "options": {
+        "a": "LangChain, LangGraph, and ChromaDB",
+        "b": "TensorFlow.js and React Native",
+        "c": "Oracle DB and SQL Server",
+        "d": "Docker Swarm and Ansible"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "What MLOps-related skill is identified as part of the primary match?",
+      "options": {
+        "a": "Docker, CI/CD pipelines, logging and monitoring for AI models",
+        "b": "Salesforce CRM and HubSpot",
+        "c": "Excel VBA macros",
+        "d": "Photoshop and Illustrator"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which experience is missing from primary match but requested in the job description?",
+      "options": {
+        "a": "Experience in cybersecurity protocols",
+        "b": "3-5 years total professional AI/ML experience",
+        "c": "Experience in front-end development frameworks",
+        "d": "Writing technical blogs"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which technology was NOT explicitly mentioned in the candidate's primary skill set?",
+      "options": {
+        "a": "Transformers and PyTorch",
+        "b": "Kubernetes or OpenShift",
+        "c": "Python programming",
+        "d": "Production-ready AI model deployment"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which MLOps framework experience is missing from the primary match?",
+      "options": {
+        "a": "Kubeflow, MLFlow, DataRobot, Airflow",
+        "b": "Docker and CI/CD",
+        "c": "Logging and monitoring",
+        "d": "Azure and AWS cloud usage"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which of the following best describes the candidate's experience level compared to the job's requirement?",
+      "options": {
+        "a": "Exactly meets the 3-5 years requirement",
+        "b": "Below the 3-5 years requested, having 2+ years",
+        "c": "More than 5 years experience",
+        "d": "No relevant experience"
+      },
+      "correct_answer": "b"
+    }
+  ],
+  "secondary_mcqs": [
+    {
+      "question": "Which additional programming language experience is noted as a secondary match?",
+      "options": {
+        "a": "Python only",
+        "b": "Java, JavaScript, C++",
+        "c": "COBOL and Fortran",
+        "d": "MATLAB only"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "What type of development experience complements AI deployment mentioned as a secondary skill?",
+      "options": {
+        "a": "Full-stack development",
+        "b": "Embedded systems programming",
+        "c": "Game design",
+        "d": "Graphic design"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which cloud DevOps tool is part of the secondary match?",
+      "options": {
+        "a": "Jenkins",
+        "b": "Photoshop",
+        "c": "Slack",
+        "d": "Asana"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which version control system is noted under secondary match skills?",
+      "options": {
+        "a": "SVN",
+        "b": "Git",
+        "c": "TFS",
+        "d": "Mercurial"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which operating system experience is highlighted as a secondary match?",
+      "options": {
+        "a": "Windows Server",
+        "b": "Linux",
+        "c": "MacOS only",
+        "d": "Chrome OS"
+      },
+      "correct_answer": "b"
+    },
+    {
+      "question": "Which certification related to cloud is found among secondary nice-to-have skills?",
+      "options": {
+        "a": "AWS Cloud Practitioner",
+        "b": "Google Cloud Architect",
+        "c": "Red Hat Certified Engineer",
+        "d": "Cisco CCNA"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which AI specialization certification is noted as a secondary match?",
+      "options": {
+        "a": "Deep Learning Specialization",
+        "b": "Certified Scrum Master",
+        "c": "Project Management Professional",
+        "d": "ITIL Foundation"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which advanced MLOps frameworks are missing as a secondary match?",
+      "options": {
+        "a": "Kubeflow, MLFlow, DataRobot, Airflow",
+        "b": "Docker and Jenkins",
+        "c": "Git and Linux",
+        "d": "Azure and AWS"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "Which aspect related to AI modeling is noted as limited or missing in secondary matches?",
+      "options": {
+        "a": "Explicit hyperparameter tuning and model validation details",
+        "b": "Version control experience",
+        "c": "Code refactoring skills",
+        "d": "Writing documentation"
+      },
+      "correct_answer": "a"
+    },
+    {
+      "question": "What level of experience does the candidate have compared to the requested 3-5 years?",
+      "options": {
+        "a": "Exactly 3-5 years",
+        "b": "Slightly below at 2+ years",
+        "c": "More than 5 years",
+        "d": "No experience"
+      },
+      "correct_answer": "b"
+    }
+  ]
+}
